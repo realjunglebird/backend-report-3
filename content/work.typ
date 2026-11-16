@@ -221,49 +221,21 @@ if ($result_orders && $result_orders->num_rows > 0) {
 </html>
 ```]
 
-Запустим получившееся приложение с помощью команды `docker compose up -d --build`. Затем протестируем получившийся API при помощи инструмента Curl (Рисунок 1).
+Запустим получившееся приложение с помощью команды `docker compose up -d --build`. Откроем главную динамическую страницу (Рисунок 1).
 
 #figure(
   image("../assets/ris-1.png"),
-  caption: [Получить список всех пользователей (GET)]
+  caption: [Главная динамическая страница]
 )
+
+Откроем по гиперссылкам созданные ранее статические страницы (Рисунок 2, 3).
 
 #figure(
   image("../assets/ris-2.png"),
-  caption: [Получить одного пользователя по ID (GET)]
+  caption: [Страница Доставка]
 )
 
 #figure(
   image("../assets/ris-3.png"),
-  caption: [Создать нового пользователя (POST)]
-)
-
-#figure(
-  image("../assets/ris-4.png"),
-  caption: [Обновить данные пользователя (PUT)]
-)
-
-#figure(
-  image("../assets/ris-5.png"),
-  caption: [Получить список всех заказов (GET)]
-)
-
-#figure(
-  image("../assets/ris-6.png"),
-  caption: [Создать новый заказ для существующего пользователя (POST)]
-)
-
-#figure(
-  image("../assets/ris-7.png"),
-  caption: [Обновить сумму и название заказа (PUT)]
-)
-
-#figure(
-  image("../assets/ris-8.png"),
-  caption: [Удалить заказ (DELETE)]
-)
-
-#figure(
-  image("../assets/ris-9.png"),
-  caption: [Удалить пользователя и проверка каскадного удаления (DELETE)]
+  caption: [Страница Контакты]
 )
